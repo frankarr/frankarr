@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [The Zero-Human Company Is Illegal in Australia. Here’s What That Actually Means.](https://smallbizai.au/the-zero-human-company-is-illegal-in-australia-heres-what-that-actually-means/)
+- [IFTTT + Calendly: Automate Your Bookings, Reminders, and Follow-Ups (No Code)](https://smallbizai.au/ifttt-calendly-automate-your-bookings-reminders-and-follow-ups-no-code/)
 <!-- SMALLBIZAI:END -->
 
 ---
