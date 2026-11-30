@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [IFTTT + Calendly: Automate Your Bookings, Reminders, and Follow-Ups (No Code)](https://smallbizai.au/ifttt-calendly-automate-your-bookings-reminders-and-follow-ups-no-code/)
+- [From Burritos to Banking: What AI Actually Looks Like Inside an Australian Business](https://smallbizai.au/from-burritos-to-banking-what-ai-actually-looks-like-inside-an-australian-business/)
 <!-- SMALLBIZAI:END -->
 
 ---
