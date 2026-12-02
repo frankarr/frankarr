@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Fake “Damaged” Photos Are the Newest Refund Scam. Here’s What to Watch For This Christmas](https://smallbizai.au/fake-damaged-photos-are-the-newest-refund-scam-heres-what-to-watch-for-this-christmas/)
+- [AI Voice Cloning Scams: What Australian Small Business Owners Need to Know](https://smallbizai.au/ai-voice-cloning-scams-what-australian-small-business-owners-need-to-know/)
 <!-- SMALLBIZAI:END -->
 
 ---
