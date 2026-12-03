@@ -4,9 +4,9 @@
 
 I've always been drawn to the moment when a new platform becomes accessible to everyone — not just the early adopters. That's what took me from mainframes at Aspect Computing, through developer evangelism at Microsoft, API strategy at Telstra, startup mentoring at muru-D, and solution architecture at AWS. And it's what I'm working on now.
 
-🇬🇧 **Arriving London 27 November 2026** — actively exploring senior roles in Developer Relations, Solutions Engineering, AI Product & Strategy, and Technical Leadership. UK, Europe, remote-global.
+🇬🇧 **London from November 2026** —  exploring senior roles in Developer Relations, Solutions Engineering, AI Product & Strategy, and Technical Leadership. UK, Europe, remote-global.
 
-> I'm currently running a fully automated, multi-agent AI publishing operation — 1,600+ articles, a 6-agent team, and a live content pipeline. That's AI Product & Strategy in practice, not on a slide.
+> I'm currently running a fully automated, multi-agent AI publishing operation — 1,700+ articles, a 6-agent team, and a live content pipeline. That's AI Product & Strategy in practice, not on a slide.
 
 **[Get in touch → frankarr.link](https://frankarr.link)**
 
@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Meta Muse is now live in Australia — here’s what small business owners need to know](https://smallbizai.au/meta-muse-is-now-live-in-australia-heres-what-small-business-owners-need-to-know/)
+- [ChatGPT Gave a Fireworks Business the Wrong Email Address. It Cost Them Everything.](https://smallbizai.au/chatgpt-gave-a-fireworks-business-the-wrong-email-address-it-cost-them-everything/)
 <!-- SMALLBIZAI:END -->
 
 ---
@@ -38,6 +38,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 - **[mathmaties](https://github.com/frankarr/mathmaties)** — iOS & Android app for kids learning maths with NFC-tagged physical number tokens
 - **[devevangelist](https://github.com/frankarr/devevangelist)** — Resources from my developer evangelism days
 - **[frankarr-wiki](https://github.com/frankarr/frankarr-wiki)** — Historical blog pages hosted on Cloudflare Pages
+- **[Starboy Reference Guide](https://starboy.frankarr.com)** — The definitive reference guide for Starboy, the wearable digital pet by Creature. Gestures, eye variants, battery tips, and owner findings.
 
 ---
 
@@ -55,11 +56,11 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## ✔️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [MEL✈️AUH✈️CDG🚘🚇🚘LON](https://frankarr.com/2026/11/27/mel%e2%9c%88%ef%b8%8fauh%e2%9c%88%ef%b8%8fcdg%f0%9f%9a%98%f0%9f%9a%87%f0%9f%9a%98lon/)
+- [My own Lilguy – My Starboy Experience: Battery Life, Charging Issues &amp; What I Learned](https://frankarr.com/2026/11/19/my-own-lilguy/)
 - [The October Performance Review: Any Improvements?](https://frankarr.com/2026/11/15/the-october-performance-review-any-improvements/)
 - [I asked a side hustle bot to build me a business.](https://frankarr.com/2026/11/02/i-asked-a-side-hustle-bot-to-build-me-a-business/)
 - [Seven attempts, zero deliveries: my week with Dragonfly Shipping](https://frankarr.com/2026/10/22/seven-attempts-zero-deliveries-my-week-with-dragonfly-shipping/)
-- [Hello Cloudflare!](https://frankarr.com/2026/10/22/hello-cloudflare/)
-- [The Agents I’m Using Right Now &lpar;Part 1: Setup &amp; Early Results&rpar;](https://frankarr.com/2026/10/12/the-agents-im-using-right-now-part-1-setup-early-results/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
@@ -68,7 +69,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 
 ![GitHub Stats](profile/stats.svg)
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=Frankarr&theme=light&hide_border=true&custom_title=Extended+GitHub+Stats)
+![GitHub Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=frankarr&hide_border=true)
 
 ## 🔏 Find Me
 
@@ -81,4 +82,4 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 
 ---
 
-*Dad. Husband. 😀 St Kilda FC member for 40+ years (blindly optimistic) 😇❤️🤍🖤 Data's grandpappy 🐕 Soon 🇦🇺🛫🛬🇬🇧*
+*Dad. Husband. St Kilda FC member for 40+ years (blindly optimistic)😇❤️🤍🖤 Data's grandpappy🐕 Now🇬🇧*
