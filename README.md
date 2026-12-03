@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [AI Voice Cloning Scams: What Australian Small Business Owners Need to Know](https://smallbizai.au/ai-voice-cloning-scams-what-australian-small-business-owners-need-to-know/)
+- [ChatGPT Gave a Fireworks Business the Wrong Email Address. It Cost Them Everything.](https://smallbizai.au/chatgpt-gave-a-fireworks-business-the-wrong-email-address-it-cost-them-everything/)
 <!-- SMALLBIZAI:END -->
 
 ---
