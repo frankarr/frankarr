@@ -2,7 +2,7 @@
 
 **40+ years in tech. Still building. 🏗️ 🧑‍💻**
 
-From mainframes at Aspect Computing to developer evangelism at Microsoft, API strategy and developer relations at Telstra, startup mentoring at muru-D, and leading solution architecture teams at AWS - I've spent my career at the intersection of software, people, and ideas.
+I've always been drawn to the moment when a new platform becomes accessible to everyone — not just the early adopters. That's what took me from mainframes at Aspect Computing, through developer evangelism at Microsoft, API strategy at Telstra, startup mentoring at muru-D, and solution architecture at AWS. And it's what I'm working on now.
 
 🇬🇧 **Arriving London 27 November 2026** — actively exploring senior roles in Developer Relations, Solutions Engineering, AI Product & Strategy, and Technical Leadership. UK, Europe, remote-global.
 
