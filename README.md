@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Manufacturing AI Is Only as Good as the Records It Reads](https://smallbizai.au/manufacturing-ai-is-only-as-good-as-the-records-it-reads/)
+- [Australian AI Weekly: 30 November-4 December 2026](https://smallbizai.au/australian-ai-weekly-04-december-2026/)
 <!-- SMALLBIZAI:END -->
 
 ---
