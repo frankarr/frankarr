@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [ChatGPT Gave a Fireworks Business the Wrong Email Address. It Cost Them Everything.](https://smallbizai.au/chatgpt-gave-a-fireworks-business-the-wrong-email-address-it-cost-them-everything/)
+- [Manufacturing AI Is Only as Good as the Records It Reads](https://smallbizai.au/manufacturing-ai-is-only-as-good-as-the-records-it-reads/)
 <!-- SMALLBIZAI:END -->
 
 ---
