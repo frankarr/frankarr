@@ -2,9 +2,9 @@
 
 **40+ years in tech. Still building. 🏗️ 🧑‍💻**
 
-I've always been drawn to the moment when a new platform becomes accessible to everyone — not just the early adopters. That's what took me from mainframes, minis, micros & PCs at Aspect Computing, through developer evangelism at Microsoft, API strategy at Telstra, startup mentoring at muru-D, and solution architecture at AWS. And it's what I'm working on now.
+I've always been drawn to the moment when a new platform becomes accessible to everyone, not just the early adopters. That's what took me from mainframes, minis, micros & PCs at Aspect Computing, through developer evangelism at Microsoft, API strategy at Telstra, startup mentoring at muru-D, and solution architecture at AWS. And it's what I'm working on now.
 
-🇬🇧 **London from November 2026** —  exploring senior roles in Developer Relations, Solutions Engineering, AI Product & Strategy, and Technical Leadership. UK, Europe, remote-global.
+🇬🇧 **Now in London (November 2026)** —  exploring senior roles in Developer Relations, Solutions Engineering, AI Product & Strategy, and Technical Leadership. UK, Europe, remote-global.
 
 > I'm currently running a fully automated, multi-agent AI publishing operation — 1,700+ articles, a 6-agent team, and a live content pipeline. That's AI Product & Strategy in practice, not on a slide.
 
