@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Australian AI Weekly: 30 November-4 December 2026](https://smallbizai.au/australian-ai-weekly-04-december-2026/)
+- [Up Bank Just Let You Connect Your Account to ChatGPT. Read the Terms First.](https://smallbizai.au/up-bank-just-let-you-connect-your-account-to-chatgpt-read-the-terms-first/)
 <!-- SMALLBIZAI:END -->
 
 ---
