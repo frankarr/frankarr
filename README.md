@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Up Bank Just Let You Connect Your Account to ChatGPT. Read the Terms First.](https://smallbizai.au/up-bank-just-let-you-connect-your-account-to-chatgpt-read-the-terms-first/)
+- [Big Tech Just Signed 10 AI Principles With a King. Nobody Has to Follow Them.](https://smallbizai.au/big-tech-just-signed-10-ai-principles-with-a-king-nobody-has-to-follow-them/)
 <!-- SMALLBIZAI:END -->
 
 ---
