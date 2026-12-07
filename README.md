@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Big Tech Just Signed 10 AI Principles With a King. Nobody Has to Follow Them.](https://smallbizai.au/big-tech-just-signed-10-ai-principles-with-a-king-nobody-has-to-follow-them/)
+- [Aussie Businesses Are Publicly Banning AI Slop — And Saying So Out Loud](https://smallbizai.au/aussie-businesses-are-publicly-banning-ai-slop-and-saying-so-out-loud/)
 <!-- SMALLBIZAI:END -->
 
 ---
