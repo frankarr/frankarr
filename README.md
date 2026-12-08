@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Aussie Businesses Are Publicly Banning AI Slop — And Saying So Out Loud](https://smallbizai.au/aussie-businesses-are-publicly-banning-ai-slop-and-saying-so-out-loud/)
+- [“Botstrapping”: How AI Is Replacing the Co-Founder You Couldn’t Afford](https://smallbizai.au/botstrapping-how-ai-is-replacing-the-co-founder-you-couldnt-afford-2/)
 <!-- SMALLBIZAI:END -->
 
 ---
