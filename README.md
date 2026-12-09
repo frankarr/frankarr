@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [“Botstrapping”: How AI Is Replacing the Co-Founder You Couldn’t Afford](https://smallbizai.au/botstrapping-how-ai-is-replacing-the-co-founder-you-couldnt-afford-2/)
+- [Australia’s AI Inquiry Heard From Big Tech, Defence, and Universities. Small Business Got a Footnote.](https://smallbizai.au/australias-ai-inquiry-heard-from-big-tech-defence-and-universities-small-business-got-a-footnote/)
 <!-- SMALLBIZAI:END -->
 
 ---
