@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Australia’s AI Inquiry Heard From Big Tech, Defence, and Universities. Small Business Got a Footnote.](https://smallbizai.au/australias-ai-inquiry-heard-from-big-tech-defence-and-universities-small-business-got-a-footnote/)
+- [Canva Built an AI Off Button. That Tells You Something.](https://smallbizai.au/canva-ai-off-button-slop-small-business-marketing/)
 <!-- SMALLBIZAI:END -->
 
 ---
