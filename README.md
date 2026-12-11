@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Canva Built an AI Off Button. That Tells You Something.](https://smallbizai.au/canva-ai-off-button-slop-small-business-marketing/)
+- [Satya Nadella Says You’re Wasting Money on AI. This Is How to Stop.](https://smallbizai.au/nadella-two-frontiers-ai-task-worth/)
 <!-- SMALLBIZAI:END -->
 
 ---
