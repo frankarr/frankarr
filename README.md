@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Satya Nadella Says You’re Wasting Money on AI. This Is How to Stop.](https://smallbizai.au/nadella-two-frontiers-ai-task-worth/)
+- [What Is Guardrails? A Plain English Explanation for Australian Small Business](https://smallbizai.au/what-is-guardrails-a-plain-english-explanation-for-australian-small-business/)
 <!-- SMALLBIZAI:END -->
 
 ---
