@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [What Is Guardrails? A Plain English Explanation for Australian Small Business](https://smallbizai.au/what-is-guardrails-a-plain-english-explanation-for-australian-small-business/)
+- [Attackers Now Have 31 Minutes to Exploit Your Business While You’re Finishing Breakfast](https://smallbizai.au/attackers-now-have-31-minutes-to-exploit-your-business-while-youre-finishing-breakfast/)
 <!-- SMALLBIZAI:END -->
 
 ---
