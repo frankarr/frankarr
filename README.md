@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Attackers Now Have 31 Minutes to Exploit Your Business While You’re Finishing Breakfast](https://smallbizai.au/attackers-now-have-31-minutes-to-exploit-your-business-while-youre-finishing-breakfast/)
+- [The Fast Fashion of Cyber Attacks: Why Australian Small Businesses Can’t Wait for a Frontier-Model Defence](https://smallbizai.au/the-fast-fashion-of-cyber-attacks-why-australian-small-businesses-cant-wait-for-a-frontier-model-defence/)
 <!-- SMALLBIZAI:END -->
 
 ---
