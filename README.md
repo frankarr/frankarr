@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [The Fast Fashion of Cyber Attacks: Why Australian Small Businesses Can’t Wait for a Frontier-Model Defence](https://smallbizai.au/the-fast-fashion-of-cyber-attacks-why-australian-small-businesses-cant-wait-for-a-frontier-model-defence/)
+- [Woolworths Lost $180m in Six Days. Here’s the Continuity Plan Every Small Business Needs Before the Next Attack](https://smallbizai.au/woolworths-lost-180m-in-six-days-heres-the-continuity-plan-every-small-business-needs-before-the-next-attack/)
 <!-- SMALLBIZAI:END -->
 
 ---
