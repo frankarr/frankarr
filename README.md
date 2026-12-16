@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Woolworths Lost $180m in Six Days. Here’s the Continuity Plan Every Small Business Needs Before the Next Attack](https://smallbizai.au/woolworths-lost-180m-in-six-days-heres-the-continuity-plan-every-small-business-needs-before-the-next-attack/)
+- [How an AI Startup Found a 3km Copper-Gold Deposit That Humans Missed for 57 Years](https://smallbizai.au/earth-ai-copper-gold-deposit-ai-mineral-discovery/)
 <!-- SMALLBIZAI:END -->
 
 ---
