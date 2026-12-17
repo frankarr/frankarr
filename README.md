@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [How an AI Startup Found a 3km Copper-Gold Deposit That Humans Missed for 57 Years](https://smallbizai.au/earth-ai-copper-gold-deposit-ai-mineral-discovery/)
+- [AI Is Quietly Replacing Entry-Level Work. Here’s What That Means If You’re a Small Business That Hires Juniors.](https://smallbizai.au/ai-replacing-entry-level-work-small-business-juniors/)
 <!-- SMALLBIZAI:END -->
 
 ---
