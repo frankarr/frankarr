@@ -32,7 +32,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 
 ## 🧰 What I've Built & Worked On
 
-- **[SmallBizAI.au](https://smallbizai.au)** — AI adoption guide for Australian small businesses. 1,600+ posts, fully automated publishing pipeline, AI agent team.
+- **[SmallBizAI.au](https://smallbizai.au)** — AI adoption guide for Australian small businesses. 1,600+ posts, fully automated publishing pipeline, AI agent team. 🦾⚙️🦞🐶😸🦅🦫🦉
 - **[Pickup](https://receptionists.smallbizai.au)** — Independent comparison of AI receptionists for Australian and UK small businesses. Live October 2026; sister site to SmallBizAI.au.
 - **[Fair Stars](https://reviews.smallbizai.au)** — Independent tracker of review-request tools for Australian and UK tradies. In development (draft preview, not yet launched).
 - **[mathmaties](https://github.com/frankarr/mathmaties)** — iOS & Android app for kids learning maths with NFC-tagged physical number tokens
