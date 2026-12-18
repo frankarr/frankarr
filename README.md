@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [AI Is Quietly Replacing Entry-Level Work. Here’s What That Means If You’re a Small Business That Hires Juniors.](https://smallbizai.au/ai-replacing-entry-level-work-small-business-juniors/)
+- [Australian AI Weekly: 14-18 December 2026](https://smallbizai.au/australian-ai-weekly-18-december-2026/)
 <!-- SMALLBIZAI:END -->
 
 ---
