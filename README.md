@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Australian AI Weekly: 14-18 December 2026](https://smallbizai.au/australian-ai-weekly-18-december-2026/)
+- [AI Just Hacked a Server on Its Own. Small Businesses Are Next in Line.](https://smallbizai.au/ai-just-hacked-a-server-on-its-own-small-businesses-are-next-in-line/)
 <!-- SMALLBIZAI:END -->
 
 ---
