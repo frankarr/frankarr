@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [AI Just Hacked a Server on Its Own. Small Businesses Are Next in Line.](https://smallbizai.au/ai-just-hacked-a-server-on-its-own-small-businesses-are-next-in-line/)
+- [No — AI Has Already Eaten Your SEO Traffic (You Just Haven’t Noticed Yet)](https://smallbizai.au/no-ai-has-already-eaten-your-seo-traffic-you-just-havent-noticed-yet/)
 <!-- SMALLBIZAI:END -->
 
 ---
