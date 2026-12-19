@@ -15,7 +15,7 @@ I've always been drawn to the moment when a new platform becomes accessible to e
 ## 🎯 What I'm Looking For
 
 - **Technical Leadership** — built and grown high-performing technical teams across APJ
-- **Developer Relations / Technical Evangelism** — my deepest craft, done at scale at Microsoft and AWS
+- **Developer Relations / Technical Evangelism** — my deepest craft, done at scale at Microsoft, Telstra and AWS
 - **Solutions Engineering / Architecture** — led SA teams across ANZ and APJ at AWS
 
 Open to: leading & developing high-performing teams, enterprise SaaS, AI infrastructure, developer tools, cloud platforms.
