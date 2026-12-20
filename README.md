@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [No — AI Has Already Eaten Your SEO Traffic (You Just Haven’t Noticed Yet)](https://smallbizai.au/no-ai-has-already-eaten-your-seo-traffic-you-just-havent-noticed-yet/)
+- [Tasks You Should Never Fully Automate (And the Ones to Hand Off First)](https://smallbizai.au/tasks-you-should-never-fully-automate-and-the-ones-to-hand-off-first/)
 <!-- SMALLBIZAI:END -->
 
 ---
