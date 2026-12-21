@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Tasks You Should Never Fully Automate (And the Ones to Hand Off First)](https://smallbizai.au/tasks-you-should-never-fully-automate-and-the-ones-to-hand-off-first/)
+- [What Tech and Automation Tools Do Australian Small Businesses Actually Use?](https://smallbizai.au/what-tech-and-automation-tools-do-australian-small-businesses-actually-use/)
 <!-- SMALLBIZAI:END -->
 
 ---
