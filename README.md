@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [What Tech and Automation Tools Do Australian Small Businesses Actually Use?](https://smallbizai.au/what-tech-and-automation-tools-do-australian-small-businesses-actually-use/)
+- [Aussie Firms Are Talking Up AI. Only One in Three Is Actually Doing Something.](https://smallbizai.au/e61-ai-adoption-gap-australia-2026/)
 <!-- SMALLBIZAI:END -->
 
 ---
