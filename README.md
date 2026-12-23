@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Aussie Firms Are Talking Up AI. Only One in Three Is Actually Doing Something.](https://smallbizai.au/e61-ai-adoption-gap-australia-2026/)
+- [Your Supplier Just Leaked Your Customer Data — IKEA, AMP Bank and the Vendor Risk Problem Every SMB Has](https://smallbizai.au/your-supplier-just-leaked-your-customer-data-ikea-amp-bank-and-the-vendor-risk-problem-every-smb-has/)
 <!-- SMALLBIZAI:END -->
 
 ---
