@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Your Supplier Just Leaked Your Customer Data — IKEA, AMP Bank and the Vendor Risk Problem Every SMB Has](https://smallbizai.au/your-supplier-just-leaked-your-customer-data-ikea-amp-bank-and-the-vendor-risk-problem-every-smb-has/)
+- [RBA: One in Five Aussie SMBs Can’t Get Finance — Here’s How AI Can Help You Get Loan-Ready](https://smallbizai.au/rba-one-in-five-aussie-smbs-cant-get-finance-heres-how-ai-can-help-you-get-loan-ready/)
 <!-- SMALLBIZAI:END -->
 
 ---
