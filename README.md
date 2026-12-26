@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Australian AI Weekly: 21-25 December 2026](https://smallbizai.au/australian-ai-weekly-25-december-2026/)
+- [Your Bank’s AI Tools Reviewed: CBA, NAB, ANZ and Westpac Business Banking in 2026](https://smallbizai.au/your-banks-ai-tools-reviewed-cba-nab-anz-and-westpac-business-banking-in-2026/)
 <!-- SMALLBIZAI:END -->
 
 ---
