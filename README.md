@@ -35,12 +35,11 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 - **[SmallBizAI.au](https://smallbizai.au)** — AI adoption guide for Australian small businesses. 1,600+ posts, fully automated publishing pipeline, AI agent team. 🦾⚙️🦞🐶😸🦅🦫🦉
 - **[Pickup](https://receptionists.smallbizai.au)** — Independent comparison of AI receptionists for Australian and UK small businesses. Live October 2026; sister site to SmallBizAI.au.
 - **[Fair Stars](https://reviews.smallbizai.au)** — Independent tracker of review-request tools for Australian and UK tradies. In development (draft preview, not yet launched).
-- **[Mae Dachs Bedtime Stories](https://maedachs.com)** — Illustrated children's bedtime books for ages 2 to 6, built and published on Amazon KDP with a multi-agent AI book pipeline (3 paperbacks live).
 - **[mathmaties](https://github.com/frankarr/mathmaties)** — iOS & Android app for kids learning maths with NFC-tagged physical number tokens
 - **[devevangelist](https://github.com/frankarr/devevangelist)** — Resources from my developer evangelism days
 - **[frankarr-wiki](https://github.com/frankarr/frankarr-wiki)** — Historical blog pages hosted on Cloudflare Pages
 - **[Starboy Reference Guide](https://starboy.frankarr.com)** — The definitive reference guide for Starboy, the wearable digital pet by Creature. Gestures, eye variants, battery tips, and owner findings. Added FAQ & user submitted stories form
-
+- **[Mae Dachs Bedtime Stories](https://maedachs.com)** — Illustrated children's bedtime books for ages 2 to 6, built and published on Amazon KDP with a multi-agent AI book pipeline (3 paperbacks live).
 ---
 
 ## 🚀 Career
