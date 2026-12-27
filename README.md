@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Your Bank’s AI Tools Reviewed: CBA, NAB, ANZ and Westpac Business Banking in 2026](https://smallbizai.au/your-banks-ai-tools-reviewed-cba-nab-anz-and-westpac-business-banking-in-2026/)
+- [We Called 38 AI Receptionist Demo Lines in Australia and the UK. Here Is Where We Are Up To.](https://smallbizai.au/we-called-38-ai-receptionist-demo-lines-in-australia-and-the-uk-here-is-where-we-are-up-to/)
 <!-- SMALLBIZAI:END -->
 
 ---
