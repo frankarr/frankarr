@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [We Called 38 AI Receptionist Demo Lines in Australia and the UK. Here Is Where We Are Up To.](https://smallbizai.au/we-called-38-ai-receptionist-demo-lines-in-australia-and-the-uk-here-is-where-we-are-up-to/)
+- [Your Shopify Store Can Now Appear in Google Gemini Checkout. Here’s What That Means.](https://smallbizai.au/shopify-google-gemini-ai-mode-checkout-australia/)
 <!-- SMALLBIZAI:END -->
 
 ---
