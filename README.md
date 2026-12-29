@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Your Shopify Store Can Now Appear in Google Gemini Checkout. Here’s What That Means.](https://smallbizai.au/shopify-google-gemini-ai-mode-checkout-australia/)
+- [The Second Wave Is Coming: AI Voices Pretending to Be Your Help Desk This Summer](https://smallbizai.au/the-second-wave-is-coming-ai-voices-pretending-to-be-your-help-desk-this-summer/)
 <!-- SMALLBIZAI:END -->
 
 ---
