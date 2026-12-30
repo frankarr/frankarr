@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [The Second Wave Is Coming: AI Voices Pretending to Be Your Help Desk This Summer](https://smallbizai.au/the-second-wave-is-coming-ai-voices-pretending-to-be-your-help-desk-this-summer/)
+- [73% of Aussie Businesses Invested in AI This Year. Only Half Bothered With Cyber Security.](https://smallbizai.au/73-of-aussie-businesses-invested-in-ai-this-year-only-half-bothered-with-cyber-security/)
 <!-- SMALLBIZAI:END -->
 
 ---
