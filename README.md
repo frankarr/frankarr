@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [73% of Aussie Businesses Invested in AI This Year. Only Half Bothered With Cyber Security.](https://smallbizai.au/73-of-aussie-businesses-invested-in-ai-this-year-only-half-bothered-with-cyber-security/)
+- [The AI Tasks That Actually Saved Time (And the Ones That Made More Work)](https://smallbizai.au/the-ai-tasks-that-actually-saved-time-and-the-ones-that-made-more-work/)
 <!-- SMALLBIZAI:END -->
 
 ---
