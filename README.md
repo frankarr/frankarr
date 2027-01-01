@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [The AI Tasks That Actually Saved Time (And the Ones That Made More Work)](https://smallbizai.au/the-ai-tasks-that-actually-saved-time-and-the-ones-that-made-more-work/)
+- [Australian AI Weekly: 28 December-1 January 2027](https://smallbizai.au/australian-ai-weekly-01-january-2027/)
 <!-- SMALLBIZAI:END -->
 
 ---
