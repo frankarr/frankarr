@@ -25,7 +25,7 @@ Open to: leading & developing high-performing teams, enterprise SaaS, AI infrast
 ## 🧠 Currently thinking about
 
 <!-- SMALLBIZAI:START -->
-- [Australian AI Weekly: 28 December-1 January 2027](https://smallbizai.au/australian-ai-weekly-01-january-2027/)
+- [AI Is Giving Australian Small Business Owners Four Hours Back Every Week — Here’s How to Keep Them](https://smallbizai.au/ai-is-giving-australian-small-business-owners-four-hours-back-every-week-heres-how-to-keep-them/)
 <!-- SMALLBIZAI:END -->
 
 ---
